@@ -4,7 +4,7 @@
     padding: 20px;
     background:
         radial-gradient(ellipse at 20% 0%, #1c1c1d, transparent 42%), var(--bg-t);
-    color: var(--text);
+    color: var(--text-t);
   border-radius: 20px;
   overflow: hidden;
 }
